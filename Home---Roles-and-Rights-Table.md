@@ -7,5 +7,5 @@ Welcome to the cSpot wiki!
 | leader | same as user, can edit items on plans to which they are assigned |
 | teacher | same as leader |
 | author | same as leader plus can create new plans |
-| editor | same as author plus can modify all plans and items, can modify default items |
+| editor | same as author plus can modify all plans and items, can modify default items, can edit songs |
 | administrator | same as editor plus manages the user table |
